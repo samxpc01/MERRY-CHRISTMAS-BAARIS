@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas My Love Baaris..❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: radial-gradient(circle at top, #641326, #18050e 75%);
+    text-align: center;
+}
+
+/* Background lights */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+    radial-gradient(circle at 10% 20%, #ffcf6b33, transparent 20%),
+    radial-gradient(circle at 90% 70%, #ff416d33, transparent 25%);
+    z-index: -1;
+}
+
+.container {
+    width: min(92%, 750px);
+    margin: auto;
+    padding: 55px 20px 70px;
+}
+
+/* Christmas decoration */
+.top {
+    font-size: 55px;
+    animation: swing 3s ease-in-out infinite;
+}
+
+@keyframes swing {
+    0%,100% { transform: rotate(-7deg); }
+    50% { transform: rotate(7deg); }
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 12vw, 100px);
+    color: #ffd778;
+    text-shadow: 0 0 15px #ffb700, 0 0 35px #ff315c;
+    margin-top: 15px;
+}
+
+.subtitle {
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+    color: #ffe6bd;
+}
+
+.card {
+    margin: 35px auto;
+    padding: 35px 25px;
+    border: 1px solid #ffda8a88;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #ffffff18, #ffffff06);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 35px #ff416d25;
+}
+
+.heart {
+    font-size: 65px;
+    display: inline-block;
+    animation: heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.message {
+    font-size: 16px;
+    line-height: 2;
+    color: #ffe9dc;
+    margin-top: 20px;
+}
+
+.names {
+    font-family: 'Great Vibes', cursive;
+    color: #ffd778;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    padding: 15px 28px;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff315c, #ff9b48);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 5px 25px #ff315c66;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 8px 35px #ff315c99;
+}
+
+#secret {
+    display: none;
+    margin-top: 25px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    color: #ffd778;
+    line-height: 1.5;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+    margin-top: 35px;
+    color: #ffd9d9;
+    font-size: 13px;
+}
+
+/* Falling snow */
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    pointer-events: none;
+    animation: snowfall linear infinite;
+    z-index: 5;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) translateX(50px);
+        opacity: .2;
+    }
+}
+
+/* Confetti */
+#confetti {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* Fairy lights */
+.lights {
+    font-size: 25px;
+    letter-spacing: 12px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #ffdf75; }
+    to { text-shadow: 0 0 25px #ffdf75; }
+}
+
+@media(max-width: 500px) {
+    .container { padding-top: 35px; }
+    .card { padding: 28px 18px; }
+    .message { font-size: 14px; }
+    .names { font-size: 35px; }
+    .subtitle { font-size: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div class="container">
+
+    <div class="lights">✨ 🎄 ✨ 🎄 ✨</div>
+
+    <div class="top">🎅🏻</div>
+
+    <h1>Merry Christmas</h1>
+
+    <p class="subtitle">
+        A LITTLE CHRISTMAS MAGIC FOR SOMEONE SPECIAL ❤️
+    </p>
+
+    <div class="card">
+
+        <div class="heart">❤️</div>
+
+        <div class="names">
+            To My baby 💕
+        </div>
+
+        <p class="message">
+            This Christmas, I don't need a thousand gifts,
+            because having someone as special as you
+            in my life is already the greatest gift.
+            <br><br>
+            May your days be filled with happiness,
+            your heart with peace, and your life
+            with endless beautiful moments.
+            <br><br>
+            You make ordinary days feel magical.
+            Wishing you the warmest and happiest Christmas!
+        </p>
+
+        <button onclick="revealLove()">
+            💌 Open Your Special Surprise
+        </button>
+
+        <div id="secret">
+            You're my favourite Christmas wish! ❤️
+            <br>
+            Always sending you love and happiness. ✨
+        </div>
+
+    </div>
+
+    <div class="lights">🎁 ✨ ❄️ ✨ 🎁</div>
+
+    <button onclick="celebrate()">
+        🎊 Celebrate Christmas!
+    </button>
+
+    <div class="footer">
+        Made with ❤️ and Christmas magic.
+        <br>
+        Merry Christmas, My Favourite Person! 🎄
+    </div>
+
+</div>
+
+<script>
+
+// Falling snowflakes
+function createSnow() {
+    const snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = Math.random() > .5 ? "❄" : "✦";
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.fontSize = (10 + Math.random() * 18) + "px";
+    snow.style.opacity = Math.random();
+    snow.style.animationDuration = (4 + Math.random() * 6) + "s";
+
+    document.body.appendChild(snow);
+
+    setTimeout(() => snow.remove(), 10000);
+}
+
+setInterval(createSnow, 180);
+
+// Reveal romantic message
+function revealLove() {
+    const secret = document.getElementById("secret");
+
+    secret.style.display = "block";
+
+    celebrate();
+}
+
+// Confetti animation
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+
+window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+function celebrate() {
+
+    const colors = [
+        "#ff315c",
+        "#ffd778",
+        "#ffffff",
+        "#00ff99",
+        "#ff9b48",
+        "#ff69b4"
+    ];
+
+    for (let i = 0; i < 180; i++) {
+
+        particles.push({
+            x: Math.random() * canvas.width,
+            y: -20 - Math.random() * canvas.height * .3,
+            size: Math.random() * 8 + 3,
+            speedX: (Math.random() - .5) * 7,
+            speedY: Math.random() * 5 + 2,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            rotation: Math.random() * 360,
+            spin: Math.random() * 8 - 4
+        });
+
+    }
+}
+
+function animateConfetti() {
+
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    particles.forEach((p, index) => {
+
+        p.x += p.speedX;
+        p.y += p.speedY;
+        p.rotation += p.spin;
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rotation * Math.PI / 180);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size/2, -p.size/2, p.size, p.size);
+        ctx.restore();
+
+        if (p.y > canvas.height + 20) {
+            particles.splice(index, 1);
+        }
+
+    });
+
+    requestAnimationFrame(animateConfetti);
+}
+
+animateConfetti();
+
+// Initial Christmas celebration
+window.addEventListener("load", () => {
+    setTimeout(celebrate, 500);
+});
+
+</script>
+
+</body>
+</html>
